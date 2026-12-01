@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "@fontsource-variable/manrope";
-import "@fontsource-variable/fraunces";
+import "@fontsource/barlow-condensed/latin-600.css";
+import "@fontsource/barlow-condensed/latin-700.css";
 import "@/app/globals.css";
 import { CONTACT, SITE, pageMetadata } from "@/lib/site";
 import { JsonLd, SiteFooter, SiteHeader } from "@/components/SiteChrome";

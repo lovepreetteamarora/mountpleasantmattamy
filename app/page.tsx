@@ -35,10 +35,10 @@ export default function Home() {
         <div className="hero-shade" />
         <div className="shell hero-content">
           <p className="hero-status"><span></span> Coming soon · Northwest Brampton</p>
-          <h1 id="project-title">Mount Pleasant<br />West</h1>
+          <h1 id="project-title">Mount Pleasant West</h1>
           <p className="hero-summary">New WideLot® townhomes and detached homes by Mattamy Homes in northwest Brampton.</p>
           <div className="hero-actions">
-            <a className="button button-light" href="#register">Get release updates <ArrowUpRight size={18} /></a>
+            <a className="button hero-cta" href="#register">Get release updates <ArrowUpRight size={18} /></a>
             <a className="hero-secondary" href="#homes">Explore the homes <ArrowDown size={16} /></a>
           </div>
         </div>
@@ -72,6 +72,18 @@ export default function Home() {
         <div className="release-note">
           <p><strong>Looking for prices or floor plans?</strong> Mattamy has yet to publish the price list, floor plans and closing dates on its public project page.</p>
           <a className="text-link" href="/blog/mount-pleasant-west-prices-floor-plans-release">Read the release guide <ArrowRight size={16} /></a>
+        </div>
+      </section>
+
+      <section className="register-band" id="register">
+        <div className="shell register-grid">
+          <div className="register-copy">
+            <p className="eyebrow">Mount Pleasant West</p>
+            <h2>Get pricing and release updates</h2>
+            <p>Tell Team Arora which homes you’re considering. Ask about prices, floor plans and availability as Mattamy releases the details.</p>
+            <a className="text-link" href={`tel:${CONTACT.phone}`}>Call {CONTACT.phoneLabel} <ArrowUpRight size={16} /></a>
+          </div>
+          <LeadForm />
         </div>
       </section>
 
@@ -125,18 +137,6 @@ export default function Home() {
               </details>
             ))}
           </div>
-        </div>
-      </section>
-
-      <section className="register-band" id="register">
-        <div className="shell register-grid">
-          <div className="register-copy">
-            <p className="eyebrow">Mount Pleasant West</p>
-            <h2>Get pricing and release updates</h2>
-            <p>Tell Team Arora which homes you’re considering. Ask about prices, floor plans and availability as Mattamy releases the details.</p>
-            <a className="text-link" href={`tel:${CONTACT.phone}`}>Call {CONTACT.phoneLabel} <ArrowUpRight size={16} /></a>
-          </div>
-          <LeadForm />
         </div>
       </section>
     </>

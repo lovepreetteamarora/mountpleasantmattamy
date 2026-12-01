@@ -14,7 +14,7 @@ function Wordmark() {
   return (
     <span className="wordmark">
       <span className="wordmark-icon" aria-hidden="true"><i></i><i></i><i></i></span>
-      <span><strong>Mount Pleasant West</strong><small>Brampton · Mattamy Homes</small></span>
+      <span><strong>Mount Pleasant West</strong><small>Brampton · Team Arora</small></span>
     </span>
   );
 }
