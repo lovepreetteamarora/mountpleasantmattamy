@@ -7,8 +7,8 @@ import { CONTACT, FAQ, ORCHARD_LINK, SITE } from "@/lib/site";
 import { posts } from "@/lib/posts";
 
 const homeTypes = [
-  { title: "WideLot® townhomes", info: "Compare room widths, parking and interior versus end-unit layouts when the model plans are released.", Icon: House },
-  { title: "Detached homes", info: "Look at lot depth, garage space and how the floor plan works for your household as release details become available.", Icon: House },
+  { title: "WideLot® townhomes", info: "When the plans come out, compare an interior town with an end unit. Look at where the windows are, how much room there is around the dining table and whether your car fits in the garage.", Icon: House },
+  { title: "Detached homes", info: "Put the floor plan next to the lot drawing. The floor plan tells you what fits indoors. The lot drawing helps you judge how much driveway and usable backyard space comes with the home.", Icon: House },
 ];
 
 export default function Home() {
@@ -36,7 +36,7 @@ export default function Home() {
         <div className="shell hero-content">
           <p className="hero-status"><span></span> Coming soon · Northwest Brampton</p>
           <h1 id="project-title">Mount Pleasant West</h1>
-          <p className="hero-summary">New WideLot® townhomes and detached homes by Mattamy Homes in northwest Brampton.</p>
+          <p className="hero-summary">Mattamy Homes is bringing WideLot® townhomes and detached homes to northwest Brampton, near Mount Pleasant GO.</p>
           <div className="hero-actions">
             <a className="button hero-cta" href="#register">Get release updates <ArrowUpRight size={18} /></a>
             <a className="hero-secondary" href="#homes">Explore the homes <ArrowDown size={16} /></a>
@@ -57,7 +57,7 @@ export default function Home() {
       <section className="shell section homes-section" id="homes">
         <div className="section-head">
           <div><p className="eyebrow">The homes</p><h2>Townhomes and detached homes</h2></div>
-          <p>Mattamy has announced two home types for Mount Pleasant West. The builder’s public page lists the community as coming soon. <a href={SITE.source}>See Mattamy’s project page</a>.</p>
+          <p>Mattamy has announced two home types for Mount Pleasant West. If you’re weighing both, think about where you need the space most. That could be around the kitchen table, in the garage or out in the yard. <a href={SITE.source}>See Mattamy’s project page</a>.</p>
         </div>
         <div className="home-grid">
           {homeTypes.map(({ title, info, Icon }) => (
@@ -70,7 +70,7 @@ export default function Home() {
           ))}
         </div>
         <div className="release-note">
-          <p><strong>Looking for prices or floor plans?</strong> Mattamy has yet to publish the price list, floor plans and closing dates on its public project page.</p>
+          <p><strong>Waiting for the price list?</strong> Mattamy’s public project page still lists Mount Pleasant West as coming soon. Prices, model plans, deposit amounts and closing dates are pending.</p>
           <a className="text-link" href="/blog/mount-pleasant-west-prices-floor-plans-release">Read the release guide <ArrowRight size={16} /></a>
         </div>
       </section>
@@ -80,7 +80,7 @@ export default function Home() {
           <div className="register-copy">
             <p className="eyebrow">Mount Pleasant West</p>
             <h2>Get pricing and release updates</h2>
-            <p>Tell Team Arora which homes you’re considering. Ask about prices, floor plans and availability as Mattamy releases the details.</p>
+            <p>Tell us which home type you’re looking at and what you’d like to know. Team Arora can follow up about pricing, floor plans or available lots as Mattamy shares the details.</p>
             <a className="text-link" href={`tel:${CONTACT.phone}`}>Call {CONTACT.phoneLabel} <ArrowUpRight size={16} /></a>
           </div>
           <LeadForm />
@@ -95,11 +95,11 @@ export default function Home() {
           </div>
           <div className="location-copy">
             <p className="eyebrow">The neighbourhood</p>
-            <h2 id="location-title">Northwest Brampton, near Mount Pleasant GO</h2>
+            <h2 id="location-title">Around Mount Pleasant GO</h2>
             <ul className="amenity-list">
-              <li><TrainFront size={20} /><div><strong>Mount Pleasant GO</strong><br />Kitchener line service toward Union Station.</div></li>
-              <li><Trees size={20} /><div><strong>Creditview-Sandalwood Park</strong><br />Local recreation and outdoor space.</div></li>
-              <li><MapPin size={20} /><div><strong>Mount Pleasant Civic Square</strong><br />A village gathering place near the library.</div></li>
+              <li><TrainFront size={20} /><div><strong>Mount Pleasant GO</strong><br />Start at 1600 Bovaird Drive West if you’re trying the Kitchener line commute. Brampton Transit also connects at the station.</div></li>
+              <li><Trees size={20} /><div><strong>Creditview-Sandalwood Park</strong><br />The park on Creditview Road has cricket and soccer fields. You can also walk the trails around the Activity Hub.</div></li>
+              <li><MapPin size={20} /><div><strong>Mount Pleasant Civic Square</strong><br />Stop at the library on Commuter Drive, then check out the playground and the square’s seasonal skating rink.</div></li>
             </ul>
             <a className="text-link" href="/location">See the area and sales office <ArrowUpRight size={16} /></a>
           </div>

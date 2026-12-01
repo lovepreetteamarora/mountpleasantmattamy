@@ -34,11 +34,12 @@ export const HEARD_ABOUT = ["Search engine", "Social media", "Friend or family",
 export const CONSENT_VERSION = "mount-pleasant-west-2026-12-01";
 
 export const FAQ = [
-  { q: "What is Mount Pleasant West by Mattamy Homes?", a: "It is a coming-soon new-home community in northwest Brampton. Mattamy Homes has announced WideLot® townhomes and detached homes." },
-  { q: "Has Mattamy released Mount Pleasant West pricing?", a: "Mattamy’s public project page lists the community as coming soon and does not show a price list. Ask Team Arora for updates when pricing and lot availability are released." },
-  { q: "Are floor plans or closing dates available?", a: "Mattamy’s public project page does not list floor plans, deposit schedules or closing dates. Check the builder’s latest release before making a purchase decision." },
+  { q: "Who is building Mount Pleasant West?", a: "Mattamy Homes is building the community. The company started in Burlington, Ontario, where founder Peter Gilgan built its first home in 1978. Mattamy has announced WideLot® townhomes and detached homes for this Brampton project." },
+  { q: "Has Mattamy released Mount Pleasant West pricing?", a: "The public project page still says coming soon. When prices come out, ask for the price of the specific lot and check whether there’s a lot premium or a charge for the exterior you want." },
+  { q: "When will floor plans and closing dates be available?", a: "Mattamy’s public project page lists no date for those details. Once a release opens, ask for the drawing and closing window for the lot you’re considering. Both can vary within the same release." },
   { q: "Is Mount Pleasant West near a GO station?", a: "Mount Pleasant GO serves the area via the Kitchener line. Check GO Transit for the current schedules and plan your trip from your specific address once lot locations are available." },
   { q: "Where is the Mattamy store?", a: "Mattamy lists its coming-soon store at 10500 Mississauga Road, Brampton, Ontario, L7A 4A4. This is the sales office address. Check the builder’s hours before visiting." },
+  { q: "How do I check which school serves a new home here?", a: "Use the actual lot address once the street and house number are available. Ask the school board to confirm the assigned school for that address and the year your child will start." },
   { q: "Who receives my registration?", a: "Team Arora at RE/MAX Optimum Realty, Brokerage handles enquiries submitted here. Registration requests information and does not reserve a home or lot." },
 ];
 

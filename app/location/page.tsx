@@ -16,7 +16,7 @@ export default function Location() {
         <div className="shell">
           <Breadcrumbs current="Neighbourhood" />
           <h1>Mount Pleasant West in northwest Brampton</h1>
-          <p>Explore the GO connection, local parks and the area around Mattamy’s planned community.</p>
+          <p>If you’re thinking of moving here, try your usual commute from the area. Then take a walk through Civic Square or spend some time at the park.</p>
         </div>
       </section>
       <section className="shell section location-detail">
@@ -25,13 +25,18 @@ export default function Location() {
           <span className="photo-credit">Lifestyle photo · Mattamy Homes</span>
         </div>
         <div className="location-copy">
-          <h2>Places to visit</h2>
+          <h2>Three stops to make when you visit</h2>
           <ul className="amenity-list">
-            <li><TrainFront size={21} /><div><strong>Mount Pleasant GO</strong><br />The Mount Pleasant station is served by the Kitchener line. <a href={GO_STATION}>Check GO Transit for station details</a>.</div></li>
-            <li><Trees size={21} /><div><strong>Creditview-Sandalwood Park</strong><br />Find outdoor recreation near Creditview Road and Sandalwood Parkway West. <a href="https://www.google.com/maps/search/?api=1&query=Creditview+Sandalwood+Park+Brampton">Open park directions</a>.</div></li>
-            <li><MapPin size={21} /><div><strong>Mount Pleasant Civic Square</strong><br />Explore the village centre and its public gathering spaces near the library. <a href={CITY_PLAN}>View Brampton’s area plan</a>.</div></li>
+            <li><TrainFront size={21} /><div><strong>Mount Pleasant GO, 1600 Bovaird Drive West</strong><br />Catch the Kitchener line here or transfer to Brampton Transit. If you plan to use the 505 Züm Bovaird, check both directions for the hours you’ll actually travel. <a href={GO_STATION}>Check GO Transit for station details</a>.</div></li>
+            <li><Trees size={21} /><div><strong>Creditview-Sandalwood Park, 10510 Creditview Road</strong><br />Brampton lists soccer and cricket fields, an Activity Hub and about three kilometres of walking trails. <a href="https://www.google.com/maps/search/?api=1&query=Creditview+Sandalwood+Park+Brampton">Open park directions</a>.</div></li>
+            <li><MapPin size={21} /><div><strong>Mount Pleasant Civic Square, 100 Commuter Drive</strong><br />You’ll find the Mount Pleasant Village library branch here. Outside, there’s a playground and a rink that operates in winter when conditions allow. <a href={CITY_PLAN}>View Brampton’s area plan</a>.</div></li>
           </ul>
         </div>
+      </section>
+      <section className="shell section sales-section">
+        <h2>Try your usual route</h2>
+        <p>Time the whole trip from the neighbourhood to work, including getting to the station and waiting for a connection. Check the ride home too, especially if you work late or need to pick someone up along the way.</p>
+        <p>Once you have a lot address, try the route from that address and check which schools serve it. A visit to the sales office gives you a starting point for getting to know the area.</p>
       </section>
       <section className="shell section sales-section">
         <div><p className="eyebrow">Mattamy store · Coming soon</p><h2>Sales office</h2><p>{STORE_ADDRESS}</p><p>Mattamy lists this as the sales office address. Check with the builder for opening hours and confirm your lot’s location separately.</p>

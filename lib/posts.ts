@@ -5,14 +5,29 @@ export const posts = [
     slug: "mount-pleasant-west-prices-floor-plans-release",
     title: "Mount Pleasant West pricing, floor plans and release updates",
     category: "Release guide",
-    description: "What Mattamy Homes has confirmed for Mount Pleasant West in Brampton, what is still pending, and what to ask when the first release opens.",
+    description: "See what Mattamy has confirmed for Mount Pleasant West and what to ask for when prices, floor plans and lot details come out.",
     image: SITE.image,
     alt: SITE.imageAlt,
-    intro: "Mattamy Homes has announced WideLot® townhomes and detached homes for Mount Pleasant West in northwest Brampton. The builder currently lists the project as coming soon. Here is what you can confirm now and what to look for when the first release opens.",
+    intro: "Mattamy has announced WideLot® townhomes and detached homes for Mount Pleasant West in northwest Brampton. Its public project page still says coming soon. If you’ve seen a price or a drawing elsewhere, check the community name and release date before you use it to work out your budget.",
     sections: [
-      { title: "What Mattamy has confirmed", paragraphs: ["There are two announced home types: WideLot® townhomes and detached homes. The builder identifies the project as part of northwest Brampton’s Mount Pleasant West neighbourhood. Its public project page currently lists the Mattamy store as coming soon at 10500 Mississauga Road. Check opening hours before planning a visit."] },
-      { title: "Prices, floor plans and lot availability", paragraphs: ["The public community page does not yet give a starting price, model widths, square footage, floor plans, deposit schedule or closings. When prices are posted, ask which lot, elevation and included features each figure covers. Put any lot premium, structural option or mandatory fee next to the base price so you can compare the same set of costs across homes.", "Ask whether the lot you want is actually in the active release. A model can remain on a floor plan sheet even when the specific lots or elevations you want are unavailable."] },
-      { title: "What to ask for when a release opens", paragraphs: ["Request the dated price list, the complete floor plan for your selected elevation, the draft site plan and the lot-specific deposit and closing schedule. Confirm where the garage and driveway sit relative to the street. Check whether the quoted interior area includes any finished lower level.", "Keep a shortlist of must-haves such as a ground-floor room, usable garage depth or a work-from-home space. With those priorities set, you can narrow down the release without guessing from a rendering."] },
+      {
+        title: "What Mattamy has confirmed",
+        paragraphs: ["The builder has announced the two home types and lists its future sales office at 10500 Mississauga Road. Check opening hours before you go. When you’re comparing lots, use their position on the site plan to judge the trip to school or the GO station."],
+      },
+      {
+        title: "How to read the price list when it comes out",
+        paragraphs: [
+          "Starting prices, model dimensions, floor plans, deposit amounts and closing dates are still pending on Mattamy’s public project page. Once the list is available, ask which lot and exterior design the starting price applies to.",
+          "For two homes you could actually buy, write down the quoted price for each lot and any extra charges for the features you want. Ask for the deposit dates in writing so you can see how much you’ll need at signing and how much is due before closing.",
+        ],
+      },
+      {
+        title: "Put the floor plan beside the lot drawing",
+        paragraphs: [
+          "Pick a room that matters to you and check its measurements. If two people work from home, see whether each desk can fit somewhere with enough room to close a door. If you need to park two cars, check the garage and driveway measurements for that lot.",
+          "Ask which windows, doors and structural options are part of the exterior design you’re looking at. If the square footage includes any finished space downstairs, ask for the area above ground separately so you can compare similar layouts.",
+        ],
+      },
     ],
     sources: [{ label: "Mattamy Homes community page", url: SITE.source }],
   },
